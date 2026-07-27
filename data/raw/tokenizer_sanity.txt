@@ -1,0 +1,20 @@
+Lily had a little red ball.
+Lily played with the ball in the garden.
+The little dog followed Lily through the garden.
+The dog was happy because Lily gave him the ball.
+A small cat slept under the old tree.
+The cat woke up and looked at the little dog.
+The dog wanted to play, but the cat wanted to sleep.
+Hello. My name is LekaLM.
+I am a small language model.
+I like stories, computers, dogs, and strange little programs.
+User: Hello. Who are you?
+Assistant: I am LekaLM.
+User: Do you like dogs?
+Assistant: Yes. I like dogs very much.
+Ćao. Ja sam mali jezički model.
+Pas je pronašao crvenu loptu u dvorištu.
+public class Dog
+{
+    public string Name { get; set; }
+}

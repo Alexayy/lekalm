@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: lekalm
+Version: 0.1.0
+Summary: A tiny decoder only language model trained from scratch
+Requires-Python: >=3.14

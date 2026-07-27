@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lekalm"
+version = "0.1.0"
+description = "A tiny decoder only language model trained from scratch"
+requires-python = ">=3.14"
+
+[tool.setuptools.packages.find]
+where = ["src"]

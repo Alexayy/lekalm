@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# PyCharm
+.idea/
+
+# Generated model checkpoints
+checkpoints/*.pt
+
+# Downloaded and generated datasets
+data/raw/tinystories/
+data/processed/tinystories/
