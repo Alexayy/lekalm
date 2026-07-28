@@ -1,3 +1,4 @@
+import sys
 import argparse
 import json
 import time
@@ -1091,8 +1092,12 @@ def main() -> None:
         print(
             "Continue with:"
         )
+        current_script = Path(
+            sys.argv[0]
+        ).as_posix()
+
         print(
-            "python scripts/train_tinystories.py --resume"
+            f"python {current_script} --resume"
         )
     else:
         print()

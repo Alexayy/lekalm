@@ -15,3 +15,7 @@ checkpoints/
 # Downloaded and generated datasets
 data/raw/tinystories/
 data/processed/tinystories/
+data/raw/
+data/cleaned/
+data/processed/
+checkpoints/
