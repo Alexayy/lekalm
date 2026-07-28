@@ -9,6 +9,9 @@ __pycache__/
 # Generated model checkpoints
 checkpoints/*.pt
 
+# Generated training checkpoints and history
+checkpoints/
+
 # Downloaded and generated datasets
 data/raw/tinystories/
 data/processed/tinystories/
